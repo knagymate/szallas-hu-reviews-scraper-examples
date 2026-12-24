@@ -1,0 +1,20 @@
+{
+  "startUrls": [
+    {
+      "url": "https://szallas.hu/hotel-villa-volgy-eger"
+    },
+    {
+      "url": "https://szallas.hu/hotel-karos-spa-zalakaros"
+    },
+    {
+      "url": "https://szallas.hu/hunguest-hotel-beke-hajduszoboszlo"
+    },
+    {
+      "url": "https://szallas.hu/thermal-hotel-visegrad"
+    }
+  ],
+  "cutoffDate": "2026-12-01",
+  "sortBy": "newestFirst",
+  "maxReviewsPerHotel": 12,
+  "alwaysReturnSummary": false
+}

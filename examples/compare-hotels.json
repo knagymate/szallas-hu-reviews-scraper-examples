@@ -1,0 +1,13 @@
+{
+  "startUrls": [
+    {
+      "url": "https://szallas.hu/hotel-silver-hajduszoboszlo"
+    },
+    {
+      "url": "https://szallas.hu/hunguest-hotel-beke-hajduszoboszlo"
+    }
+  ],
+  "sortBy": "newestFirst",
+  "maxReviewsPerHotel": 25,
+  "alwaysReturnSummary": false
+}

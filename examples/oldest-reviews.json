@@ -1,0 +1,10 @@
+{
+  "startUrls": [
+    {
+      "url": "https://szallas.hu/hotel-villa-volgy-eger"
+    }
+  ],
+  "sortBy": "oldestFirst",
+  "maxReviewsPerHotel": 50,
+  "alwaysReturnSummary": false
+}

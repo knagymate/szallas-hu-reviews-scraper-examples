@@ -1,0 +1,52 @@
+{
+  "startUrls": [
+    {
+      "url": "https://szallas.hu/hotel-villa-volgy-eger"
+    },
+    {
+      "url": "https://szallas.hu/hunguest-hotel-pelion-tapolca"
+    },
+    {
+      "url": "https://szallas.hu/hotel-silver-hajduszoboszlo"
+    },
+    {
+      "url": "https://szallas.hu/hunguest-hotel-beke-hajduszoboszlo"
+    },
+    {
+      "url": "https://szallas.hu/hotel-palota-lillafured"
+    },
+    {
+      "url": "https://szallas.hu/hotel-karos-spa-zalakaros"
+    },
+    {
+      "url": "https://szallas.hu/thermal-hotel-visegrad"
+    },
+    {
+      "url": "https://szallas.hu/hotel-europa-fit-heviz"
+    },
+    {
+      "url": "https://szallas.hu/ensana-thermal-heviz"
+    },
+    {
+      "url": "https://szallas.hu/hotel-aquarell-cegled"
+    },
+    {
+      "url": "https://szallas.hu/greenfield-hotel-golf-spa-bukfurdo"
+    },
+    {
+      "url": "https://szallas.hu/hotel-sopron"
+    },
+    {
+      "url": "https://szallas.hu/park-inn-by-radisson-sarvar-resort-spa"
+    },
+    {
+      "url": "https://szallas.hu/hotel-divinus-debrecen"
+    },
+    {
+      "url": "https://szallas.hu/aquamarina-hotel-visegrad"
+    }
+  ],
+  "cutoffDate": "2030-01-01",
+  "maxReviewsPerHotel": 1,
+  "alwaysReturnSummary": false
+}
